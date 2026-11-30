@@ -1,0 +1,391 @@
+[
+  {
+    "version": 1,
+    "id": "santuario-piloto-01",
+    "juego": "santuario",
+    "variante": "vigias",
+    "dificultad": "normal",
+    "datos": {
+      "title": "Los cuatro vigías",
+      "type": "Guardianes",
+      "desc": "Los guardianes esperan el juramento. Interpreta los relieves y orienta sus miradas.",
+      "figs": [
+        "owl",
+        "wolf",
+        "deer",
+        "snake"
+      ],
+      "reliefs": [
+        [
+          "owl",
+          "Vigía",
+          "Custodia la noche"
+        ],
+        [
+          "wolf",
+          "Custodio",
+          "Defiende el patio"
+        ],
+        [
+          "deer",
+          "Caminante",
+          "Cruza los bosques"
+        ],
+        [
+          "snake",
+          "Oráculo",
+          "Conoce los rumbos"
+        ]
+      ],
+      "clues": [
+        [
+          "Inscripción",
+          "Los cuatro rumbos son distintos."
+        ],
+        [
+          "",
+          "El caminante mira al oeste."
+        ],
+        [
+          "",
+          "El custodio mira al rumbo inmediatamente anterior al del oráculo en sentido horario."
+        ],
+        [
+          "",
+          "El vigía mira al rumbo opuesto al custodio."
+        ]
+      ],
+      "rot": true,
+      "start": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "answer": {
+        "rot": [
+          2,
+          0,
+          3,
+          1
+        ]
+      },
+      "guide": "Las figuras no cambian de pedestal. La flecha dorada indica hacia dónde mira cada una. Arrastra en círculo o usa los botones de giro; cada paso es de 90°. Norte está arriba. Una figura que mira al rumbo de un pedestal mira en la dirección de ese pedestal respecto al centro, no hacia la figura que lo ocupa.",
+      "explain": "Caminante al oeste. Si el oráculo mirase al sur, el vigía repetiría oeste; si mirase al norte, el custodio repetiría oeste. Por tanto oráculo este, custodio norte y vigía sur."
+    },
+    "explicacion": "Caminante al oeste. Si el oráculo mirase al sur, el vigía repetiría oeste; si mirase al norte, el custodio repetiría oeste. Por tanto oráculo este, custodio norte y vigía sur."
+  },
+  {
+    "version": 1,
+    "id": "santuario-piloto-02",
+    "juego": "santuario",
+    "variante": "ofrendas",
+    "dificultad": "normal",
+    "datos": {
+      "title": "Ofrendas del cauce",
+      "type": "Ofrendas",
+      "desc": "Cuatro reliquias, cuatro guardianes. Cada ofrenda pertenece a un único altar.",
+      "figs": [
+        "lynx",
+        "heron",
+        "bear",
+        "fish"
+      ],
+      "items": [
+        "seed",
+        "flame",
+        "key",
+        "shell"
+      ],
+      "reliefs": [
+        [
+          "lynx",
+          "Custodio",
+          "Protege los secretos"
+        ],
+        [
+          "heron",
+          "Vigía",
+          "Recorre los humedales"
+        ],
+        [
+          "bear",
+          "Guardián",
+          "Vigila el hogar"
+        ],
+        [
+          "fish",
+          "Peregrino",
+          "Habita el cauce"
+        ]
+      ],
+      "clues": [
+        [
+          "Inscripción",
+          "Cada guardián recibe una ofrenda distinta."
+        ],
+        [
+          "",
+          "La llave está en el pedestal inmediatamente anterior al de la concha en sentido horario."
+        ],
+        [
+          "",
+          "La semilla está frente a la llave."
+        ],
+        [
+          "",
+          "El custodio recibe la concha o la llama."
+        ],
+        [
+          "",
+          "El peregrino no recibe la concha."
+        ],
+        [
+          "",
+          "El vigía recibe la semilla o la llave. El peregrino no recibe la llave."
+        ]
+      ],
+      "offer": true,
+      "answer": {
+        "offer": [
+          "flame",
+          "key",
+          "shell",
+          "seed"
+        ]
+      },
+      "guide": "Selecciona una ofrenda y pulsa su hueco, o arrástrala desde la bandeja. Puedes mover las ya colocadas. En sentido horario: arriba → derecha → abajo → izquierda. Las inscripciones se refieren a los pedestales, no a hacia dónde mira una figura.",
+      "explain": "La relación llave → concha → semilla fija tres pedestales consecutivos y deja llama en el cuarto. Las exclusiones del custodio, peregrino y vigía dejan flame, key, shell, seed en N, E, S, O."
+    },
+    "explicacion": "La relación llave → concha → semilla fija tres pedestales consecutivos y deja llama en el cuarto. Las exclusiones del custodio, peregrino y vigía dejan flame, key, shell, seed en N, E, S, O."
+  },
+  {
+    "version": 1,
+    "id": "santuario-piloto-03",
+    "juego": "santuario",
+    "variante": "fundadores",
+    "dificultad": "normal",
+    "datos": {
+      "title": "El orden de los fundadores",
+      "type": "Jerarquía",
+      "desc": "Los pedestales quedaron vacíos tras la caída del reino. Restituye las figuras en su lugar.",
+      "figs": [
+        "crown",
+        "healer",
+        "smith",
+        "sailor"
+      ],
+      "reliefs": [
+        [
+          "crown",
+          "La Corona",
+          "Soberano"
+        ],
+        [
+          "healer",
+          "La Mano",
+          "Sanadora"
+        ],
+        [
+          "smith",
+          "El Fuego",
+          "Herrero"
+        ],
+        [
+          "sailor",
+          "La Vela",
+          "Navegante"
+        ]
+      ],
+      "clues": [
+        [
+          "Inscripción",
+          "La Mano se encuentra frente a la Vela."
+        ],
+        [
+          "",
+          "El Fuego precede inmediatamente a la Mano en sentido horario."
+        ],
+        [
+          "",
+          "La Corona no custodia el norte ni el poniente."
+        ],
+        [
+          "",
+          "La Vela no ocupa ni el norte ni el poniente."
+        ]
+      ],
+      "place": true,
+      "answer": {
+        "fig": [
+          "healer",
+          "crown",
+          "sailor",
+          "smith"
+        ]
+      },
+      "guide": "Coloca las cuatro estatuas arrastrándolas desde la bandeja, o seleccionando una y pulsando un pedestal. Puedes intercambiarlas. Poniente significa oeste. El recorrido horario sigue N → E → S → O.",
+      "explain": "Vela y Mano son opuestas. Fuego ocupa el pedestal anterior a Mano. Corona no puede estar al norte ni al oeste y Vela no puede estar al norte ni al poniente: queda healer, crown, sailor, smith en N, E, S, O."
+    },
+    "explicacion": "Vela y Mano son opuestas. Fuego ocupa el pedestal anterior a Mano. Corona no puede estar al norte ni al oeste y Vela no puede estar al norte ni al poniente: queda healer, crown, sailor, smith en N, E, S, O."
+  },
+  {
+    "version": 1,
+    "id": "santuario-piloto-04",
+    "juego": "santuario",
+    "variante": "ceremonia",
+    "dificultad": "dificil",
+    "datos": {
+      "title": "La ceremonia del alba",
+      "type": "Ritual",
+      "desc": "Cinco altares permanecen apagados. El orden del ritual se conserva en una inscripción.",
+      "figs": [
+        "water",
+        "flame",
+        "wind",
+        "stone",
+        "dawn"
+      ],
+      "reliefs": [],
+      "clues": [
+        [
+          "Inscripción",
+          "La Piedra abre o cierra el canto."
+        ],
+        [
+          "",
+          "El Alba habla inmediatamente después del Agua."
+        ],
+        [
+          "",
+          "La Brasa habla antes del Agua, pero no abre el canto."
+        ],
+        [
+          "",
+          "El Viento habla antes de la Brasa."
+        ],
+        [
+          "",
+          "La Piedra no pronuncia la última palabra."
+        ]
+      ],
+      "ritual": true,
+      "answer": {
+        "seq": [
+          3,
+          2,
+          1,
+          0,
+          4
+        ]
+      },
+      "guide": "Pulsa los altares en el orden que deduzcas. La secuencia queda visible debajo del patio. Pulsa una posición de la secuencia para retirar esa elección y las posteriores, sin perder intentos. Solo la validación consume una oportunidad.",
+      "explain": "Piedra abre. Viento precede a Brasa, que precede a Agua, y Alba va justo después del Agua. Queda Piedra, Viento, Brasa, Agua, Alba."
+    },
+    "explicacion": "Piedra abre. Viento precede a Brasa, que precede a Agua, y Alba va justo después del Agua. Queda Piedra, Viento, Brasa, Agua, Alba."
+  },
+  {
+    "version": 1,
+    "id": "santuario-piloto-05",
+    "juego": "santuario",
+    "variante": "plus",
+    "dificultad": "plus",
+    "datos": {
+      "title": "El pacto de los cuatro linajes",
+      "type": "Pacto · PLUS",
+      "desc": "Restituye los guardianes, sus ofrendas, sus miradas y el orden del pacto. Ninguna parte se comprueba por separado.",
+      "figs": [
+        "jaguar",
+        "ibis",
+        "turtle",
+        "fox"
+      ],
+      "items": [
+        "seed",
+        "flame",
+        "key",
+        "shell"
+      ],
+      "reliefs": [
+        [
+          "jaguar",
+          "La Garra",
+          "Linaje del fuego"
+        ],
+        [
+          "ibis",
+          "La Pluma",
+          "Linaje de la vida"
+        ],
+        [
+          "turtle",
+          "El Caparazón",
+          "Linaje de las aguas"
+        ],
+        [
+          "fox",
+          "La Sombra",
+          "Linaje de los caminos"
+        ]
+      ],
+      "clues": [
+        [
+          "Inscripción",
+          "I · La Sombra guarda el norte. La Garra sigue inmediatamente a la Sombra en sentido horario. La Pluma está frente a la Garra."
+        ],
+        [
+          "",
+          "II · La semilla está frente a la llama. La llave sigue inmediatamente a la llama en sentido horario. La Pluma recibe la concha."
+        ],
+        [
+          "",
+          "III · Todos miran rumbos distintos. La concha mira al rumbo de su pedestal. La llama mira un cuarto de vuelta en sentido horario respecto de la concha. La llave mira al rumbo opuesto al de la llama."
+        ],
+        [
+          "",
+          "IV · La semilla abre el pacto. La llave precede inmediatamente a la llama. La concha se presenta antes que la llave."
+        ]
+      ],
+      "place": true,
+      "offer": true,
+      "rot": true,
+      "ritual": true,
+      "plus": true,
+      "start": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "answer": {
+        "fig": [
+          "fox",
+          "jaguar",
+          "turtle",
+          "ibis"
+        ],
+        "offer": [
+          "flame",
+          "key",
+          "seed",
+          "shell"
+        ],
+        "rot": [
+          0,
+          2,
+          1,
+          3
+        ],
+        "seq": [
+          2,
+          3,
+          1,
+          0
+        ]
+      },
+      "guide": "Resuelve por etapas: coloca figuras y ofrendas, orienta las miradas y después prepara el orden de activación. Las pistas se relacionan. Las ofrendas, el giro y la secuencia pertenecen al pedestal; si intercambias figuras, permanecen allí. No se confirma ninguna etapa hasta accionar el altar.",
+      "explain": "Resuelve primero los pedestales, luego las reliquias, las miradas y por último el pacto. En N, E, S, O: figuras fox, jaguar, turtle, ibis; ofrendas flame, key, seed, shell; miradas N, S, E, O. Ritual: S, O, E, N."
+    },
+    "explicacion": "Resuelve primero los pedestales, luego las reliquias, las miradas y por último el pacto. En N, E, S, O: figuras fox, jaguar, turtle, ibis; ofrendas flame, key, seed, shell; miradas N, S, E, O. Ritual: S, O, E, N."
+  }
+]

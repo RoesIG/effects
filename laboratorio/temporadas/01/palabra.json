@@ -1,0 +1,44 @@
+[
+  {
+    "version": 1,
+    "id": "palabra-piloto-01",
+    "juego": "palabra",
+    "variante": "diario",
+    "dificultad": "normal",
+    "datos": {
+      "palabras": [
+        {
+          "target": "UMBRAL",
+          "label": "UMBRAL",
+          "rows": 6,
+          "def": "Parte inferior de una entrada; también, límite a partir del cual comienza algo."
+        }
+      ]
+    },
+    "explicacion": "UMBRAL: seis letras, sin tilde; designa la parte inferior de una entrada o un límite."
+  },
+  {
+    "version": 1,
+    "id": "palabra-piloto-02",
+    "juego": "palabra",
+    "variante": "plus",
+    "dificultad": "plus",
+    "datos": {
+      "palabras": [
+        {
+          "target": "ESTRENO",
+          "label": "ESTRENO",
+          "rows": 6,
+          "def": "Primera representación o exhibición pública de una obra."
+        },
+        {
+          "target": "RODAJES",
+          "label": "RODAJES",
+          "rows": 6,
+          "def": "Acciones de filmar escenas de una película u otra obra audiovisual."
+        }
+      ]
+    },
+    "explicacion": "ESTRENO y RODAJES pertenecen al proceso cinematográfico: filmar y exhibir una obra por primera vez."
+  }
+]

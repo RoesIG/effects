@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "season": "01",
+  "assignments": {
+    "2026-12-01/palabra/normal": {
+      "id": "palabra-piloto-01",
+      "file": "palabra.json"
+    },
+    "2026-12-01/estructura/normal": {
+      "id": "estructura-piloto-01",
+      "file": "estructura.json"
+    },
+    "2026-12-01/trama/normal": {
+      "id": "trama-piloto-02",
+      "file": "trama.json"
+    },
+    "2026-12-01/santuario/normal": {
+      "id": "santuario-piloto-01",
+      "file": "santuario.json"
+    },
+    "2026-12-01/lenguaje/normal": {
+      "id": "lenguaje-piloto-01",
+      "file": "lenguaje.json"
+    },
+    "2026-12-01/senal-perdida/normal": {
+      "id": "senal-perdida-piloto-01",
+      "file": "senal-perdida.json"
+    }
+  }
+}

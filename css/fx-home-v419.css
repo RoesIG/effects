@@ -1,0 +1,12 @@
+/* FX Tools 4.19 · open Inicio. No changes to the tool geometry or animation code. */
+body.fx-unified.fx-home.fx-open-home:not(.fx-direct-mode) .workspace-layout{grid-template-columns:minmax(0,1fr);gap:0;}
+body.fx-unified.fx-home.fx-open-home .workspace{width:100%;}
+body.fx-unified.fx-home.fx-open-home .stage-surface{background:radial-gradient(ellipse 30% 48% at 60% 50%,#49263626,transparent 92%),#0e0c11;}
+/* Center a bounded composition rather than stretching the original tools. */
+@media(min-width:691px){
+ body.fx-unified.fx-home.fx-open-home #stage-roulette,
+ body.fx-unified.fx-home.fx-open-home .tool-stage:not(#stage-roulette){width:min(100%,1240px);align-self:center;margin-inline:auto;box-sizing:border-box;grid-template-columns:minmax(210px,35%) minmax(0,1fr);column-gap:clamp(18px,4vw,72px);padding-inline:clamp(22px,3vw,48px);}
+ body.fx-unified.fx-home.fx-open-home .stage-nav{padding-inline:max(22px,calc((100% - 1120px)/2));}
+}
+/* Narrow screens retain the previous stacked arrangement. */
+@media(max-width:690px){body.fx-unified.fx-home.fx-open-home .stage-surface{background:radial-gradient(ellipse 70% 40% at 50% 56%,#49263626,transparent 92%),#0e0c11;}}

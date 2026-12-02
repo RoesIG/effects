@@ -1,0 +1,3714 @@
+{
+  "version": 1,
+  "season": "01",
+  "assignments": {
+    "2026-12-01/palabra/normal": {
+      "id": "palabra-piloto-01",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-01/estructura/normal": {
+      "id": "estructura-piloto-01",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-01/trama/normal": {
+      "id": "trama-piloto-02",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-01/santuario/normal": {
+      "id": "santuario-piloto-01",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2026-12-01/lenguaje/normal": {
+      "id": "lenguaje-piloto-01",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2026-12-01/senal-perdida/normal": {
+      "id": "senal-perdida-piloto-01",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2026-12-03/caja-negra/normal": {
+      "id": "caja-negra-t01-008",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2026-12-05/caja-negra/normal": {
+      "id": "caja-negra-piloto-01",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2026-12-09/caja-negra/normal": {
+      "id": "caja-negra-t01-020",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2026-12-12/caja-negra/normal": {
+      "id": "caja-negra-t01-023",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2026-12-13/caja-negra/normal": {
+      "id": "caja-negra-t01-010",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2026-12-16/caja-negra/normal": {
+      "id": "caja-negra-t01-005",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2026-12-20/caja-negra/normal": {
+      "id": "caja-negra-t01-016",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2026-12-22/caja-negra/normal": {
+      "id": "caja-negra-t01-028",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2026-12-27/caja-negra/normal": {
+      "id": "caja-negra-t01-019",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2026-12-28/caja-negra/normal": {
+      "id": "caja-negra-t01-013",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-01-02/caja-negra/normal": {
+      "id": "caja-negra-t01-022",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2027-01-03/caja-negra/normal": {
+      "id": "caja-negra-t01-003",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2027-01-06/caja-negra/normal": {
+      "id": "caja-negra-t01-018",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2027-01-09/caja-negra/normal": {
+      "id": "caja-negra-t01-014",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-01-14/caja-negra/normal": {
+      "id": "caja-negra-t01-024",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2027-01-17/caja-negra/normal": {
+      "id": "caja-negra-t01-007",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2027-01-18/caja-negra/normal": {
+      "id": "caja-negra-t01-017",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2027-01-22/caja-negra/normal": {
+      "id": "caja-negra-t01-011",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-01-26/caja-negra/normal": {
+      "id": "caja-negra-piloto-04",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2027-01-28/caja-negra/normal": {
+      "id": "caja-negra-t01-002",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2027-01-31/caja-negra/normal": {
+      "id": "caja-negra-piloto-02",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-02-02/caja-negra/normal": {
+      "id": "caja-negra-t01-015",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2027-02-06/caja-negra/normal": {
+      "id": "caja-negra-t01-027",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2027-02-08/caja-negra/normal": {
+      "id": "caja-negra-t01-006",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2027-02-12/caja-negra/normal": {
+      "id": "caja-negra-t01-012",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-02-14/caja-negra/normal": {
+      "id": "caja-negra-t01-026",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "filtros"
+    },
+    "2027-02-18/caja-negra/normal": {
+      "id": "caja-negra-t01-001",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2027-02-20/caja-negra/normal": {
+      "id": "caja-negra-t01-021",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "division"
+    },
+    "2027-02-25/caja-negra/normal": {
+      "id": "caja-negra-t01-009",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "absorcion"
+    },
+    "2027-02-26/caja-negra/normal": {
+      "id": "caja-negra-t01-004",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "espejos"
+    },
+    "2026-12-03/caja-negra/plus": {
+      "id": "caja-negra-t01-030",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-14/caja-negra/plus": {
+      "id": "caja-negra-t01-029",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/caja-negra/plus": {
+      "id": "caja-negra-piloto-05",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/caja-negra/plus": {
+      "id": "caja-negra-t01-031",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-25/caja-negra/plus": {
+      "id": "caja-negra-t01-032",
+      "file": "caja-negra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-02/estructura/normal": {
+      "id": "estructura-t01-012",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/estructura/normal": {
+      "id": "estructura-t01-002",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-04/estructura/normal": {
+      "id": "estructura-t01-086",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-05/estructura/normal": {
+      "id": "estructura-t01-075",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-06/estructura/normal": {
+      "id": "estructura-t01-060",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-07/estructura/normal": {
+      "id": "estructura-t01-073",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-08/estructura/normal": {
+      "id": "estructura-t01-070",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-09/estructura/normal": {
+      "id": "estructura-t01-026",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-10/estructura/normal": {
+      "id": "estructura-t01-050",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-11/estructura/normal": {
+      "id": "estructura-t01-018",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-12/estructura/normal": {
+      "id": "estructura-t01-033",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-13/estructura/normal": {
+      "id": "estructura-t01-043",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-14/estructura/normal": {
+      "id": "estructura-t01-010",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-15/estructura/normal": {
+      "id": "estructura-t01-057",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-16/estructura/normal": {
+      "id": "estructura-t01-025",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-17/estructura/normal": {
+      "id": "estructura-t01-041",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-18/estructura/normal": {
+      "id": "estructura-t01-011",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-19/estructura/normal": {
+      "id": "estructura-t01-028",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-20/estructura/normal": {
+      "id": "estructura-t01-019",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-21/estructura/normal": {
+      "id": "estructura-t01-061",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-22/estructura/normal": {
+      "id": "estructura-t01-036",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-23/estructura/normal": {
+      "id": "estructura-t01-072",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-24/estructura/normal": {
+      "id": "estructura-t01-045",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-25/estructura/normal": {
+      "id": "estructura-t01-001",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-26/estructura/normal": {
+      "id": "estructura-t01-032",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-27/estructura/normal": {
+      "id": "estructura-t01-062",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-28/estructura/normal": {
+      "id": "estructura-t01-068",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-29/estructura/normal": {
+      "id": "estructura-t01-078",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-30/estructura/normal": {
+      "id": "estructura-t01-087",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-31/estructura/normal": {
+      "id": "estructura-t01-004",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-01/estructura/normal": {
+      "id": "estructura-t01-009",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-02/estructura/normal": {
+      "id": "estructura-t01-038",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-03/estructura/normal": {
+      "id": "estructura-t01-069",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-04/estructura/normal": {
+      "id": "estructura-t01-014",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-05/estructura/normal": {
+      "id": "estructura-t01-039",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-06/estructura/normal": {
+      "id": "estructura-t01-047",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-07/estructura/normal": {
+      "id": "estructura-t01-077",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-08/estructura/normal": {
+      "id": "estructura-t01-079",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-09/estructura/normal": {
+      "id": "estructura-t01-029",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-10/estructura/normal": {
+      "id": "estructura-t01-058",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-11/estructura/normal": {
+      "id": "estructura-t01-067",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-12/estructura/normal": {
+      "id": "estructura-t01-031",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-13/estructura/normal": {
+      "id": "estructura-t01-048",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-14/estructura/normal": {
+      "id": "estructura-t01-007",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-15/estructura/normal": {
+      "id": "estructura-t01-022",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-16/estructura/normal": {
+      "id": "estructura-t01-013",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-17/estructura/normal": {
+      "id": "estructura-t01-056",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-18/estructura/normal": {
+      "id": "estructura-t01-084",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-19/estructura/normal": {
+      "id": "estructura-t01-064",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-20/estructura/normal": {
+      "id": "estructura-t01-046",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-21/estructura/normal": {
+      "id": "estructura-t01-074",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-22/estructura/normal": {
+      "id": "estructura-t01-083",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-23/estructura/normal": {
+      "id": "estructura-t01-076",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-24/estructura/normal": {
+      "id": "estructura-t01-034",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-25/estructura/normal": {
+      "id": "estructura-t01-006",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-26/estructura/normal": {
+      "id": "estructura-t01-054",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-27/estructura/normal": {
+      "id": "estructura-t01-081",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-28/estructura/normal": {
+      "id": "estructura-t01-008",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-29/estructura/normal": {
+      "id": "estructura-t01-021",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-30/estructura/normal": {
+      "id": "estructura-t01-015",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-31/estructura/normal": {
+      "id": "estructura-t01-003",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-01/estructura/normal": {
+      "id": "estructura-t01-071",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-02/estructura/normal": {
+      "id": "estructura-t01-059",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-03/estructura/normal": {
+      "id": "estructura-t01-037",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-04/estructura/normal": {
+      "id": "estructura-t01-017",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-05/estructura/normal": {
+      "id": "estructura-t01-030",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-06/estructura/normal": {
+      "id": "estructura-t01-053",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-07/estructura/normal": {
+      "id": "estructura-t01-085",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-08/estructura/normal": {
+      "id": "estructura-t01-035",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-09/estructura/normal": {
+      "id": "estructura-t01-082",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-10/estructura/normal": {
+      "id": "estructura-t01-066",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-11/estructura/normal": {
+      "id": "estructura-t01-027",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-12/estructura/normal": {
+      "id": "estructura-t01-088",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-13/estructura/normal": {
+      "id": "estructura-t01-051",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-14/estructura/normal": {
+      "id": "estructura-t01-042",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-15/estructura/normal": {
+      "id": "estructura-t01-049",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-16/estructura/normal": {
+      "id": "estructura-t01-065",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-17/estructura/normal": {
+      "id": "estructura-t01-020",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-18/estructura/normal": {
+      "id": "estructura-t01-016",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-19/estructura/normal": {
+      "id": "estructura-t01-063",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-20/estructura/normal": {
+      "id": "estructura-t01-089",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-21/estructura/normal": {
+      "id": "estructura-t01-023",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-22/estructura/normal": {
+      "id": "estructura-t01-044",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-23/estructura/normal": {
+      "id": "estructura-t01-080",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-24/estructura/normal": {
+      "id": "estructura-t01-052",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-25/estructura/normal": {
+      "id": "estructura-t01-005",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-26/estructura/normal": {
+      "id": "estructura-t01-055",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-27/estructura/normal": {
+      "id": "estructura-t01-024",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-28/estructura/normal": {
+      "id": "estructura-t01-040",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/estructura/plus": {
+      "id": "estructura-t01-plus-02",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-10/estructura/plus": {
+      "id": "estructura-t01-plus-05",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-17/estructura/plus": {
+      "id": "estructura-t01-plus-01",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-24/estructura/plus": {
+      "id": "estructura-t01-plus-11",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-31/estructura/plus": {
+      "id": "estructura-t01-plus-03",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-07/estructura/plus": {
+      "id": "estructura-t01-plus-06",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-14/estructura/plus": {
+      "id": "estructura-t01-plus-12",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-21/estructura/plus": {
+      "id": "estructura-t01-plus-10",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/estructura/plus": {
+      "id": "estructura-t01-plus-09",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-04/estructura/plus": {
+      "id": "estructura-t01-plus-08",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-11/estructura/plus": {
+      "id": "estructura-t01-plus-07",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/estructura/plus": {
+      "id": "estructura-piloto-02",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-25/estructura/plus": {
+      "id": "estructura-t01-plus-04",
+      "file": "estructura.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-06/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-08",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2026-12-09/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-08",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2026-12-10/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-03",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2026-12-14/lenguaje/normal": {
+      "id": "lenguaje-t01-002",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2026-12-16/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-04",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2026-12-20/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-02",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2026-12-23/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-08",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2026-12-26/lenguaje/normal": {
+      "id": "lenguaje-t01-004",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2026-12-30/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-03",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2027-01-01/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-01",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2027-01-04/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-01",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2027-01-06/lenguaje/normal": {
+      "id": "lenguaje-t01-007",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2027-01-10/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-01",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2027-01-12/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-05",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2027-01-15/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-03",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2027-01-20/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-06",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2027-01-23/lenguaje/normal": {
+      "id": "lenguaje-t01-003",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2027-01-25/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-04",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2027-01-28/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-04",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2027-01-30/lenguaje/normal": {
+      "id": "lenguaje-t01-001",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2027-02-03/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-05",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2027-02-05/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-05",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2027-02-08/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-07",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2027-02-13/lenguaje/normal": {
+      "id": "lenguaje-t01-006",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2027-02-15/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-02",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2027-02-18/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-lexico-06",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "lexico"
+    },
+    "2027-02-21/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-contraste-06",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "contraste"
+    },
+    "2027-02-25/lenguaje/normal": {
+      "id": "lenguaje-t01-005",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "registros"
+    },
+    "2027-02-27/lenguaje/normal": {
+      "id": "lenguaje-t01-v2-sintaxis-07",
+      "file": "lenguaje.json",
+      "version": 2,
+      "variant": "sintaxis"
+    },
+    "2026-12-10/lenguaje/plus": {
+      "id": "lenguaje-t01-008",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/lenguaje/plus": {
+      "id": "lenguaje-t01-011",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/lenguaje/plus": {
+      "id": "lenguaje-piloto-02",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-25/lenguaje/plus": {
+      "id": "lenguaje-t01-010",
+      "file": "lenguaje.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-02/palabra/normal": {
+      "id": "palabra-t01-042",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/palabra/normal": {
+      "id": "palabra-t01-039",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-04/palabra/normal": {
+      "id": "palabra-t01-078",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-05/palabra/normal": {
+      "id": "palabra-t01-061",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-06/palabra/normal": {
+      "id": "palabra-t01-029",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-07/palabra/normal": {
+      "id": "palabra-t01-089",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-08/palabra/normal": {
+      "id": "palabra-t01-057",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-09/palabra/normal": {
+      "id": "palabra-t01-028",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-10/palabra/normal": {
+      "id": "palabra-t01-080",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-11/palabra/normal": {
+      "id": "palabra-t01-020",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-12/palabra/normal": {
+      "id": "palabra-t01-081",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-13/palabra/normal": {
+      "id": "palabra-t01-019",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-14/palabra/normal": {
+      "id": "palabra-t01-075",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-15/palabra/normal": {
+      "id": "palabra-t01-087",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-16/palabra/normal": {
+      "id": "palabra-t01-003",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-17/palabra/normal": {
+      "id": "palabra-t01-004",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-18/palabra/normal": {
+      "id": "palabra-t01-041",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-19/palabra/normal": {
+      "id": "palabra-t01-006",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-20/palabra/normal": {
+      "id": "palabra-t01-051",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-21/palabra/normal": {
+      "id": "palabra-t01-065",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-22/palabra/normal": {
+      "id": "palabra-t01-001",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-23/palabra/normal": {
+      "id": "palabra-t01-023",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-24/palabra/normal": {
+      "id": "palabra-t01-064",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-25/palabra/normal": {
+      "id": "palabra-t01-045",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-26/palabra/normal": {
+      "id": "palabra-t01-040",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-27/palabra/normal": {
+      "id": "palabra-t01-011",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-28/palabra/normal": {
+      "id": "palabra-t01-005",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-29/palabra/normal": {
+      "id": "palabra-t01-071",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-30/palabra/normal": {
+      "id": "palabra-t01-010",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-31/palabra/normal": {
+      "id": "palabra-t01-072",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-01/palabra/normal": {
+      "id": "palabra-t01-037",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-02/palabra/normal": {
+      "id": "palabra-t01-013",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-03/palabra/normal": {
+      "id": "palabra-t01-083",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-04/palabra/normal": {
+      "id": "palabra-t01-063",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-05/palabra/normal": {
+      "id": "palabra-t01-031",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-06/palabra/normal": {
+      "id": "palabra-t01-048",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-07/palabra/normal": {
+      "id": "palabra-t01-052",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-08/palabra/normal": {
+      "id": "palabra-t01-021",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-09/palabra/normal": {
+      "id": "palabra-t01-074",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-10/palabra/normal": {
+      "id": "palabra-t01-054",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-11/palabra/normal": {
+      "id": "palabra-t01-007",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-12/palabra/normal": {
+      "id": "palabra-t01-082",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-13/palabra/normal": {
+      "id": "palabra-t01-076",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-14/palabra/normal": {
+      "id": "palabra-t01-069",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-15/palabra/normal": {
+      "id": "palabra-t01-056",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-16/palabra/normal": {
+      "id": "palabra-t01-024",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-17/palabra/normal": {
+      "id": "palabra-t01-016",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-18/palabra/normal": {
+      "id": "palabra-t01-025",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-19/palabra/normal": {
+      "id": "palabra-t01-047",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-20/palabra/normal": {
+      "id": "palabra-t01-038",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-21/palabra/normal": {
+      "id": "palabra-t01-022",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-22/palabra/normal": {
+      "id": "palabra-t01-030",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-23/palabra/normal": {
+      "id": "palabra-t01-027",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-24/palabra/normal": {
+      "id": "palabra-t01-059",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-25/palabra/normal": {
+      "id": "palabra-t01-077",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-26/palabra/normal": {
+      "id": "palabra-t01-012",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-27/palabra/normal": {
+      "id": "palabra-t01-034",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-28/palabra/normal": {
+      "id": "palabra-t01-008",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-29/palabra/normal": {
+      "id": "palabra-t01-035",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-30/palabra/normal": {
+      "id": "palabra-t01-018",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-31/palabra/normal": {
+      "id": "palabra-t01-044",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-01/palabra/normal": {
+      "id": "palabra-t01-084",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-02/palabra/normal": {
+      "id": "palabra-t01-032",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-03/palabra/normal": {
+      "id": "palabra-t01-046",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-04/palabra/normal": {
+      "id": "palabra-t01-068",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-05/palabra/normal": {
+      "id": "palabra-t01-066",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-06/palabra/normal": {
+      "id": "palabra-t01-015",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-07/palabra/normal": {
+      "id": "palabra-t01-002",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-08/palabra/normal": {
+      "id": "palabra-t01-009",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-09/palabra/normal": {
+      "id": "palabra-t01-017",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-10/palabra/normal": {
+      "id": "palabra-t01-055",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-11/palabra/normal": {
+      "id": "palabra-t01-060",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-12/palabra/normal": {
+      "id": "palabra-t01-050",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-13/palabra/normal": {
+      "id": "palabra-t01-079",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-14/palabra/normal": {
+      "id": "palabra-t01-085",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-15/palabra/normal": {
+      "id": "palabra-t01-058",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-16/palabra/normal": {
+      "id": "palabra-t01-088",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-17/palabra/normal": {
+      "id": "palabra-t01-036",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-18/palabra/normal": {
+      "id": "palabra-t01-073",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-19/palabra/normal": {
+      "id": "palabra-t01-049",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-20/palabra/normal": {
+      "id": "palabra-t01-067",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-21/palabra/normal": {
+      "id": "palabra-t01-062",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-22/palabra/normal": {
+      "id": "palabra-t01-033",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-23/palabra/normal": {
+      "id": "palabra-t01-086",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-24/palabra/normal": {
+      "id": "palabra-t01-070",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-25/palabra/normal": {
+      "id": "palabra-t01-043",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-26/palabra/normal": {
+      "id": "palabra-t01-014",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-27/palabra/normal": {
+      "id": "palabra-t01-053",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-28/palabra/normal": {
+      "id": "palabra-t01-026",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/palabra/plus": {
+      "id": "palabra-t01-090",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-10/palabra/plus": {
+      "id": "palabra-t01-095",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-17/palabra/plus": {
+      "id": "palabra-piloto-02",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-24/palabra/plus": {
+      "id": "palabra-t01-096",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-31/palabra/plus": {
+      "id": "palabra-t01-092",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-07/palabra/plus": {
+      "id": "palabra-t01-094",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-14/palabra/plus": {
+      "id": "palabra-t01-099",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-21/palabra/plus": {
+      "id": "palabra-t01-101",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/palabra/plus": {
+      "id": "palabra-t01-093",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-04/palabra/plus": {
+      "id": "palabra-t01-100",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-11/palabra/plus": {
+      "id": "palabra-t01-097",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/palabra/plus": {
+      "id": "palabra-t01-098",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-25/palabra/plus": {
+      "id": "palabra-t01-091",
+      "file": "palabra.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-04/santuario/normal": {
+      "id": "santuario-t01-020",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2026-12-07/santuario/normal": {
+      "id": "santuario-t01-022",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2026-12-11/santuario/normal": {
+      "id": "santuario-t01-013",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2026-12-15/santuario/normal": {
+      "id": "santuario-t01-025",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2026-12-16/santuario/normal": {
+      "id": "santuario-t01-001",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2026-12-19/santuario/normal": {
+      "id": "santuario-t01-019",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2026-12-24/santuario/normal": {
+      "id": "santuario-t01-012",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2026-12-25/santuario/normal": {
+      "id": "santuario-t01-015",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2026-12-29/santuario/normal": {
+      "id": "santuario-t01-024",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2027-01-02/santuario/normal": {
+      "id": "santuario-t01-007",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2027-01-04/santuario/normal": {
+      "id": "santuario-t01-010",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-01-07/santuario/normal": {
+      "id": "santuario-t01-026",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2027-01-10/santuario/normal": {
+      "id": "santuario-t01-021",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2027-01-12/santuario/normal": {
+      "id": "santuario-t01-009",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-01-16/santuario/normal": {
+      "id": "santuario-t01-003",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2027-01-20/santuario/normal": {
+      "id": "santuario-t01-028",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2027-01-23/santuario/normal": {
+      "id": "santuario-t01-017",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2027-01-24/santuario/normal": {
+      "id": "santuario-t01-011",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-01-27/santuario/normal": {
+      "id": "santuario-t01-006",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2027-01-30/santuario/normal": {
+      "id": "santuario-t01-016",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2027-02-04/santuario/normal": {
+      "id": "santuario-piloto-02",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-02-07/santuario/normal": {
+      "id": "santuario-t01-005",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2027-02-09/santuario/normal": {
+      "id": "santuario-t01-023",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2027-02-11/santuario/normal": {
+      "id": "santuario-t01-018",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "fundadores"
+    },
+    "2027-02-16/santuario/normal": {
+      "id": "santuario-t01-014",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-02-17/santuario/normal": {
+      "id": "santuario-t01-002",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2027-02-22/santuario/normal": {
+      "id": "santuario-t01-027",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ceremonia"
+    },
+    "2027-02-24/santuario/normal": {
+      "id": "santuario-t01-008",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "ofrendas"
+    },
+    "2027-02-28/santuario/normal": {
+      "id": "santuario-t01-004",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "vigias"
+    },
+    "2026-12-24/santuario/plus": {
+      "id": "santuario-piloto-05",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-07/santuario/plus": {
+      "id": "santuario-t01-030",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-04/santuario/plus": {
+      "id": "santuario-t01-032",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-11/santuario/plus": {
+      "id": "santuario-t01-031",
+      "file": "santuario.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-05/senal-perdida/normal": {
+      "id": "senal-perdida-t01-009",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2026-12-07/senal-perdida/normal": {
+      "id": "senal-perdida-t01-021",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2026-12-11/senal-perdida/normal": {
+      "id": "senal-perdida-t01-024",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2026-12-13/senal-perdida/normal": {
+      "id": "senal-perdida-t01-007",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2026-12-17/senal-perdida/normal": {
+      "id": "senal-perdida-t01-022",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2026-12-21/senal-perdida/normal": {
+      "id": "senal-perdida-t01-020",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2026-12-23/senal-perdida/normal": {
+      "id": "senal-perdida-t01-011",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2026-12-27/senal-perdida/normal": {
+      "id": "senal-perdida-t01-001",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2026-12-28/senal-perdida/normal": {
+      "id": "senal-perdida-t01-026",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2026-12-31/senal-perdida/normal": {
+      "id": "senal-perdida-t01-016",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2027-01-03/senal-perdida/normal": {
+      "id": "senal-perdida-t01-012",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2027-01-08/senal-perdida/normal": {
+      "id": "senal-perdida-t01-003",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2027-01-11/senal-perdida/normal": {
+      "id": "senal-perdida-t01-027",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2027-01-13/senal-perdida/normal": {
+      "id": "senal-perdida-t01-017",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2027-01-17/senal-perdida/normal": {
+      "id": "senal-perdida-t01-008",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2027-01-20/senal-perdida/normal": {
+      "id": "senal-perdida-piloto-04",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2027-01-23/senal-perdida/normal": {
+      "id": "senal-perdida-t01-018",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2027-01-26/senal-perdida/normal": {
+      "id": "senal-perdida-t01-002",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2027-01-28/senal-perdida/normal": {
+      "id": "senal-perdida-t01-014",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2027-01-31/senal-perdida/normal": {
+      "id": "senal-perdida-t01-004",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2027-02-03/senal-perdida/normal": {
+      "id": "senal-perdida-piloto-03",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2027-02-05/senal-perdida/normal": {
+      "id": "senal-perdida-t01-028",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2027-02-09/senal-perdida/normal": {
+      "id": "senal-perdida-t01-010",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2027-02-13/senal-perdida/normal": {
+      "id": "senal-perdida-t01-005",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2027-02-14/senal-perdida/normal": {
+      "id": "senal-perdida-t01-015",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2027-02-18/senal-perdida/normal": {
+      "id": "senal-perdida-piloto-02",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "fragmentos"
+    },
+    "2027-02-21/senal-perdida/normal": {
+      "id": "senal-perdida-t01-023",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "transmisor"
+    },
+    "2027-02-23/senal-perdida/normal": {
+      "id": "senal-perdida-t01-006",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "frecuencia"
+    },
+    "2027-02-28/senal-perdida/normal": {
+      "id": "senal-perdida-t01-019",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "identidad"
+    },
+    "2026-12-17/senal-perdida/plus": {
+      "id": "senal-perdida-piloto-05",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-31/senal-perdida/plus": {
+      "id": "senal-perdida-t01-032",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/senal-perdida/plus": {
+      "id": "senal-perdida-t01-031",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/senal-perdida/plus": {
+      "id": "senal-perdida-t01-030",
+      "file": "senal-perdida.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-02/trama/normal": {
+      "id": "trama-t01-077",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/trama/normal": {
+      "id": "trama-t01-073",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-04/trama/normal": {
+      "id": "trama-t01-044",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-05/trama/normal": {
+      "id": "trama-t01-043",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-06/trama/normal": {
+      "id": "trama-t01-076",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-07/trama/normal": {
+      "id": "trama-t01-084",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-08/trama/normal": {
+      "id": "trama-t01-031",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-09/trama/normal": {
+      "id": "trama-t01-096",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-10/trama/normal": {
+      "id": "trama-t01-095",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-11/trama/normal": {
+      "id": "trama-t01-023",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-12/trama/normal": {
+      "id": "trama-t01-042",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-13/trama/normal": {
+      "id": "trama-t01-089",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-14/trama/normal": {
+      "id": "trama-t01-068",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-15/trama/normal": {
+      "id": "trama-t01-019",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-16/trama/normal": {
+      "id": "trama-t01-075",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-17/trama/normal": {
+      "id": "trama-t01-058",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-18/trama/normal": {
+      "id": "trama-t01-045",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-19/trama/normal": {
+      "id": "trama-t01-092",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-20/trama/normal": {
+      "id": "trama-t01-024",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-21/trama/normal": {
+      "id": "trama-t01-063",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-22/trama/normal": {
+      "id": "trama-t01-015",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-23/trama/normal": {
+      "id": "trama-t01-086",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-24/trama/normal": {
+      "id": "trama-t01-055",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-25/trama/normal": {
+      "id": "trama-t01-029",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-26/trama/normal": {
+      "id": "trama-t01-085",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-27/trama/normal": {
+      "id": "trama-t01-022",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-28/trama/normal": {
+      "id": "trama-t01-065",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-29/trama/normal": {
+      "id": "trama-t01-050",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-30/trama/normal": {
+      "id": "trama-t01-083",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-31/trama/normal": {
+      "id": "trama-t01-062",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-01/trama/normal": {
+      "id": "trama-t01-014",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-02/trama/normal": {
+      "id": "trama-t01-054",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-03/trama/normal": {
+      "id": "trama-t01-036",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-04/trama/normal": {
+      "id": "trama-t01-097",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-05/trama/normal": {
+      "id": "trama-t01-080",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-06/trama/normal": {
+      "id": "trama-piloto-03",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-07/trama/normal": {
+      "id": "trama-t01-040",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-08/trama/normal": {
+      "id": "trama-t01-017",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-09/trama/normal": {
+      "id": "trama-t01-088",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-10/trama/normal": {
+      "id": "trama-t01-051",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-11/trama/normal": {
+      "id": "trama-t01-059",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-12/trama/normal": {
+      "id": "trama-t01-041",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-13/trama/normal": {
+      "id": "trama-t01-087",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-14/trama/normal": {
+      "id": "trama-t01-082",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-15/trama/normal": {
+      "id": "trama-t01-070",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-16/trama/normal": {
+      "id": "trama-t01-052",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-17/trama/normal": {
+      "id": "trama-t01-039",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-18/trama/normal": {
+      "id": "trama-t01-081",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-19/trama/normal": {
+      "id": "trama-t01-091",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-20/trama/normal": {
+      "id": "trama-t01-018",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-21/trama/normal": {
+      "id": "trama-piloto-01",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-22/trama/normal": {
+      "id": "trama-t01-060",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-23/trama/normal": {
+      "id": "trama-t01-021",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-24/trama/normal": {
+      "id": "trama-t01-038",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-25/trama/normal": {
+      "id": "trama-t01-056",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-26/trama/normal": {
+      "id": "trama-t01-047",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-27/trama/normal": {
+      "id": "trama-t01-013",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-28/trama/normal": {
+      "id": "trama-t01-049",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-29/trama/normal": {
+      "id": "trama-t01-069",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-30/trama/normal": {
+      "id": "trama-t01-090",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-01-31/trama/normal": {
+      "id": "trama-t01-094",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-01/trama/normal": {
+      "id": "trama-t01-016",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-02/trama/normal": {
+      "id": "trama-t01-030",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-03/trama/normal": {
+      "id": "trama-t01-028",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-04/trama/normal": {
+      "id": "trama-t01-093",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-05/trama/normal": {
+      "id": "trama-t01-034",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-06/trama/normal": {
+      "id": "trama-t01-046",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-07/trama/normal": {
+      "id": "trama-t01-072",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-08/trama/normal": {
+      "id": "trama-t01-079",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-09/trama/normal": {
+      "id": "trama-t01-026",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-10/trama/normal": {
+      "id": "trama-t01-033",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-11/trama/normal": {
+      "id": "trama-t01-027",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-12/trama/normal": {
+      "id": "trama-t01-037",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-13/trama/normal": {
+      "id": "trama-t01-074",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-14/trama/normal": {
+      "id": "trama-t01-067",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-15/trama/normal": {
+      "id": "trama-t01-066",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-16/trama/normal": {
+      "id": "trama-t01-064",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-17/trama/normal": {
+      "id": "trama-t01-078",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-18/trama/normal": {
+      "id": "trama-t01-020",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-19/trama/normal": {
+      "id": "trama-t01-048",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-20/trama/normal": {
+      "id": "trama-t01-053",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-21/trama/normal": {
+      "id": "trama-t01-057",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-22/trama/normal": {
+      "id": "trama-piloto-04",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-23/trama/normal": {
+      "id": "trama-t01-035",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-24/trama/normal": {
+      "id": "trama-t01-098",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-25/trama/normal": {
+      "id": "trama-t01-032",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-26/trama/normal": {
+      "id": "trama-t01-071",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-27/trama/normal": {
+      "id": "trama-t01-061",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2027-02-28/trama/normal": {
+      "id": "trama-t01-025",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "diario"
+    },
+    "2026-12-03/trama/plus": {
+      "id": "trama-t01-001",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-10/trama/plus": {
+      "id": "trama-t01-005",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-17/trama/plus": {
+      "id": "trama-t01-008",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-24/trama/plus": {
+      "id": "trama-t01-009",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-31/trama/plus": {
+      "id": "trama-t01-007",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-07/trama/plus": {
+      "id": "trama-t01-011",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-14/trama/plus": {
+      "id": "trama-t01-002",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-21/trama/plus": {
+      "id": "trama-t01-004",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-01-28/trama/plus": {
+      "id": "trama-t01-012",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-04/trama/plus": {
+      "id": "trama-piloto-05",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-11/trama/plus": {
+      "id": "trama-t01-006",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-18/trama/plus": {
+      "id": "trama-t01-010",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2027-02-25/trama/plus": {
+      "id": "trama-t01-003",
+      "file": "trama.json",
+      "version": 1,
+      "variant": "plus"
+    },
+    "2026-12-03/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-04",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2026-12-04/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-04",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2026-12-08/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-03",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2026-12-11/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-07",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2026-12-14/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-06",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2026-12-18/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-02",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2026-12-19/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-08",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2026-12-22/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-03",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2026-12-27/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-03",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2026-12-30/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-08",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2026-12-31/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-02",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2027-01-05/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-04",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2027-01-07/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-01",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2027-01-09/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-02",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2027-01-13/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-05",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2027-01-16/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-01",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2027-01-19/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-04",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2027-01-22/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-07",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2027-01-24/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-01",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2027-01-27/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-05",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2027-02-01/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-03",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2027-02-04/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-07",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2027-02-07/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-01",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2027-02-09/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-06",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2027-02-12/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-05",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2027-02-14/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-galerias-08",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "galerias"
+    },
+    "2027-02-17/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-torre-08",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "torre"
+    },
+    "2027-02-22/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-05",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2027-02-24/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-planta-06",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "planta"
+    },
+    "2027-02-27/arquitecto/normal": {
+      "id": "arquitecto-t01-v2-volumen-07",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "volumen"
+    },
+    "2026-12-03/arquitecto/plus": {
+      "id": "arquitecto-t01-v2-plus-01",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-31/arquitecto/plus": {
+      "id": "arquitecto-t01-v2-plus-03",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-07/arquitecto/plus": {
+      "id": "arquitecto-t01-v2-plus-02",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-02-04/arquitecto/plus": {
+      "id": "arquitecto-t01-v2-plus-04",
+      "file": "arquitecto.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-02/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-05",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2026-12-06/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-04",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2026-12-08/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-02",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2026-12-10/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-06",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2026-12-14/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-02",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2026-12-18/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-03",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2026-12-21/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-04",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2026-12-22/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-03",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2026-12-26/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-06",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2026-12-30/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-07",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2026-12-31/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-03",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2027-01-05/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-08",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2027-01-08/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-01",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2027-01-11/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-06",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2027-01-12/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-06",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2027-01-15/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-04",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2027-01-18/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-08",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2027-01-21/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-02",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2027-01-24/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-05",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2027-01-29/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-07",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2027-02-01/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-03",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2027-02-02/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-01",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2027-02-06/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-01",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2027-02-08/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-07",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2027-02-12/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-07",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2027-02-16/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-08",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2027-02-19/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-equilibrio-04",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "equilibrio"
+    },
+    "2027-02-20/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-laboratorio-05",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "laboratorio"
+    },
+    "2027-02-25/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-emergencia-01",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "emergencia"
+    },
+    "2027-02-28/camara-oculta/normal": {
+      "id": "camara-oculta-t01-v2-maquina-08",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "maquina"
+    },
+    "2026-12-10/camara-oculta/plus": {
+      "id": "camara-oculta-t01-v2-plus-02",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-31/camara-oculta/plus": {
+      "id": "camara-oculta-t01-v2-plus-03",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-21/camara-oculta/plus": {
+      "id": "camara-oculta-t01-v2-plus-05",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-02-25/camara-oculta/plus": {
+      "id": "camara-oculta-t01-v2-plus-01",
+      "file": "camara-oculta.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-03/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-05",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2026-12-06/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-02",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2026-12-07/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-06",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2026-12-12/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-04",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2026-12-15/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-01",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2026-12-17/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-07",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2026-12-19/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-05",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2026-12-24/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-04",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2026-12-25/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-02",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2026-12-29/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-06",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2027-01-01/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-04",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-01-05/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-08",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2027-01-07/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-01",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2027-01-09/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-08",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2027-01-14/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-06",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2027-01-16/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-08",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-01-19/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-02",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2027-01-22/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-03",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2027-01-26/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-03",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2027-01-27/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-07",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-02-01/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-08",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2027-02-03/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-05",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-02-05/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-01",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2027-02-10/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-06",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2027-02-13/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-03",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2027-02-15/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-02",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-02-19/cartografia/normal": {
+      "id": "cartografia-t01-v2-laminas-01",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "laminas"
+    },
+    "2027-02-22/cartografia/normal": {
+      "id": "cartografia-t01-v2-expedicion-05",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "expedicion"
+    },
+    "2027-02-23/cartografia/normal": {
+      "id": "cartografia-t01-v2-sumergido-03",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "sumergido"
+    },
+    "2027-02-27/cartografia/normal": {
+      "id": "cartografia-t01-v2-atlas-07",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "atlas"
+    },
+    "2026-12-03/cartografia/plus": {
+      "id": "cartografia-t01-v2-plus-03",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-17/cartografia/plus": {
+      "id": "cartografia-t01-v2-plus-01",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-24/cartografia/plus": {
+      "id": "cartografia-t01-v2-plus-02",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-07/cartografia/plus": {
+      "id": "cartografia-t01-v2-plus-05",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-14/cartografia/plus": {
+      "id": "cartografia-t01-v2-plus-04",
+      "file": "cartografia.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-02/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-05",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2026-12-04/ecos/normal": {
+      "id": "ecos-t01-v2-foto-02",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2026-12-08/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-05",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2026-12-12/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-06",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2026-12-13/ecos/normal": {
+      "id": "ecos-t01-v2-foto-05",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2026-12-18/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-07",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2026-12-20/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-02",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2026-12-24/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-02",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2026-12-25/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-08",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2026-12-28/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-08",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2027-01-01/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-08",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-01-03/ecos/normal": {
+      "id": "ecos-t01-v2-foto-08",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2027-01-06/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-06",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-01-11/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-06",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2027-01-14/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-04",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2027-01-17/ecos/normal": {
+      "id": "ecos-t01-v2-foto-03",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2027-01-19/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-03",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2027-01-21/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-01",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-01-25/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-04",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2027-01-29/ecos/normal": {
+      "id": "ecos-t01-v2-foto-04",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2027-01-31/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-01",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2027-02-04/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-02",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-02-06/ecos/normal": {
+      "id": "ecos-t01-v2-foto-07",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2027-02-10/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-07",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2027-02-11/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-07",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2027-02-15/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-04",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-02-17/ecos/normal": {
+      "id": "ecos-t01-v2-tormenta-01",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "tormenta"
+    },
+    "2027-02-21/ecos/normal": {
+      "id": "ecos-t01-v2-foto-01",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "foto"
+    },
+    "2027-02-23/ecos/normal": {
+      "id": "ecos-t01-v2-sombras-03",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "sombras"
+    },
+    "2027-02-26/ecos/normal": {
+      "id": "ecos-t01-v2-negativo-05",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "negativo"
+    },
+    "2026-12-24/ecos/plus": {
+      "id": "ecos-t01-v2-plus-05",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-14/ecos/plus": {
+      "id": "ecos-t01-v2-plus-03",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-21/ecos/plus": {
+      "id": "ecos-t01-v2-plus-01",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-02-04/ecos/plus": {
+      "id": "ecos-t01-v2-plus-02",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-02-11/ecos/plus": {
+      "id": "ecos-t01-v2-plus-04",
+      "file": "ecos.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-02/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-08",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2026-12-05/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-01",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2026-12-09/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-08",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2026-12-10/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-03",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2026-12-15/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-07",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2026-12-17/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-05",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2026-12-21/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-05",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2026-12-23/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-02",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2026-12-26/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-05",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2026-12-29/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-03",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2027-01-02/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-06",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-01-04/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-06",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2027-01-08/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-04",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2027-01-10/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-01",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-01-13/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-02",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2027-01-15/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-05",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2027-01-18/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-02",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2027-01-21/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-01",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2027-01-25/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-02",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-01-29/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-04",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2027-01-30/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-08",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2027-02-02/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-04",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2027-02-07/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-03",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-02-10/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-07",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2027-02-11/orientacion/normal": {
+      "id": "orientacion-t01-v2-estelar-06",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estelar"
+    },
+    "2027-02-16/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-01",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2027-02-19/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-07",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-02-20/orientacion/normal": {
+      "id": "orientacion-t01-v2-solar-06",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "solar"
+    },
+    "2027-02-24/orientacion/normal": {
+      "id": "orientacion-t01-v2-planetaria-04",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "planetaria"
+    },
+    "2027-02-26/orientacion/normal": {
+      "id": "orientacion-t01-v2-estacional-08",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "estacional"
+    },
+    "2026-12-10/orientacion/plus": {
+      "id": "orientacion-t01-v2-plus-04",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2026-12-17/orientacion/plus": {
+      "id": "orientacion-t01-v2-plus-05",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-01-21/orientacion/plus": {
+      "id": "orientacion-t01-v2-plus-01",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "plus"
+    },
+    "2027-02-11/orientacion/plus": {
+      "id": "orientacion-t01-v2-plus-03",
+      "file": "orientacion.json",
+      "version": 2,
+      "variant": "plus"
+    }
+  }
+}

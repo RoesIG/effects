@@ -1,15 +1,18 @@
 /* Manzana dorada: extrusión 3D ligera de la textura original, sin dependencias. */
 (() => {
   'use strict';
-  const wrapper = document.querySelector('.apple-control');
-  const canvas = document.querySelector('#apple-canvas');
+  document.querySelectorAll('.apple-control').forEach(wrapper => {
+  const canvas = wrapper.querySelector('canvas');
+  const model = wrapper.dataset.model || 'apple';
   if (!wrapper || !canvas || !canvas.getContext) return;
   const context = canvas.getContext('2d');
   if (!context) return;
-  const spriteBytes = Uint8Array.from(atob('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHUoAv8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALJkEf9UJAn/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1KAL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsmQR/7JkEf91KAL/VCQJ/3UoAv91KAL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACyZBH/26IT//7/5v/bohP/VCQJ/7JkEf/sy0X/26IT/3UoAv91KAL/AAAAAAAAAAAAAAAAAAAAAAAAAACyZBH/26IT/+ruV//2+JL//v/m//7/5v/+/+b/9viS/+ruV//bohP/dSgC/3UoAv8AAAAAAAAAAAAAAAAAAAAAsmQR/9uiE//q7lf/6u5X/+ruV//q7lf/6u5X/+ruV//sy0X/6u5X/9uiE/91KAL/AAAAAAAAAAAAAAAAAAAAALJkEf/bohP/7MtF/+ruV//sy0X/6u5X/+zLRf/sy0X/7MtF/+ruV//sy0X/VBIJ/wAAAAAAAAAAAAAAAAAAAAB1KAL/26IT/9uiE//sy0X/7MtF/9uiE//bohP/7MtF/9uiE//q7lf/7MtF/1QSCf8AAAAAAAAAAAAAAAAAAAAAdSgC/9uiE//bohP/26IT/9uiE//bohP/7MtF/9uiE//bohP/6u5X/9uiE/9UEgn/AAAAAAAAAAAAAAAAAAAAAAAAAAB1KAL/26IT/9uiE//sy0X/26IT/9uiE//bohP/7MtF/9uiE/9UEgn/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdSgC/7JkEf/bohP/26IT/9uiE//sy0X/7MtF/9uiE/+yZBH/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABUEgn/smQR/9uiE/+yZBH/smQR/9uiE/+yZBH/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFQSCf91KAL/dSgC/3UoAv9UEgn/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='), character => character.charCodeAt(0));
+  let spriteBytes = Uint8Array.from(atob('AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHUoAv8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALJkEf9UJAn/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1KAL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAsmQR/7JkEf91KAL/VCQJ/3UoAv91KAL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACyZBH/26IT//7/5v/bohP/VCQJ/7JkEf/sy0X/26IT/3UoAv91KAL/AAAAAAAAAAAAAAAAAAAAAAAAAACyZBH/26IT/+ruV//2+JL//v/m//7/5v/+/+b/9viS/+ruV//bohP/dSgC/3UoAv8AAAAAAAAAAAAAAAAAAAAAsmQR/9uiE//q7lf/6u5X/+ruV//q7lf/6u5X/+ruV//sy0X/6u5X/9uiE/91KAL/AAAAAAAAAAAAAAAAAAAAALJkEf/bohP/7MtF/+ruV//sy0X/6u5X/+zLRf/sy0X/7MtF/+ruV//sy0X/VBIJ/wAAAAAAAAAAAAAAAAAAAAB1KAL/26IT/9uiE//sy0X/7MtF/9uiE//bohP/7MtF/9uiE//q7lf/7MtF/1QSCf8AAAAAAAAAAAAAAAAAAAAAdSgC/9uiE//bohP/26IT/9uiE//bohP/7MtF/9uiE//bohP/6u5X/9uiE/9UEgn/AAAAAAAAAAAAAAAAAAAAAAAAAAB1KAL/26IT/9uiE//sy0X/26IT/9uiE//bohP/7MtF/9uiE/9UEgn/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdSgC/7JkEf/bohP/26IT/9uiE//sy0X/7MtF/9uiE/+yZBH/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABUEgn/smQR/9uiE/+yZBH/smQR/9uiE/+yZBH/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFQSCf91KAL/dSgC/3UoAv9UEgn/VBIJ/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=='), character => character.charCodeAt(0));
+  if (model === "armor") spriteBytes = Uint8Array.from(atob("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOQDb/DkA2/w5ANv8OQDb/DkA2/wAAAAAAAAAAAAAAAAAAAAAOQDb/DkA2/w5ANv8OQDb/DkA2/wAAAAAAAAAADkA2//////+i++j/S+3b/w5ANv8AAAAAAAAAAAAAAAAAAAAADkA2//////+i++j/S+3b/w5ANv8AAAAAAAAAAA5ANv+i++j/S+3b/0vt2/8fxbT/DkA2/wAAAAAAAAAADkA2/x/FtP+i++j/S+3b/0vt2/8OQDb/AAAAAAAAAAAOQDb/S+3b/0vt2/9L7dv/ovvo/x/FtP8OQDb/DkA2/x/FtP9L7dv/S+3b/0vt2/9L7dv/DkA2/wAAAAAAAAAADkA2/xqqp/8fxbT/S+3b//////+i++j/ovvo/6L76P9L7dv/S+3b/0vt2/8fxbT/Gqqn/w5ANv8AAAAAAAAAAAklIP8JJSD/Gqqn/6L76P+i++j/ovvo/0vt2/9L7dv/S+3b/0vt2/9L7dv/Gqqn/wklIP8JJSD/AAAAAAAAAAAAAAAAAAAAAAklIP+i++j/ovvo/0vt2/9L7dv/S+3b/0vt2/9L7dv/S+3b/wklIP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJJSD/S+3b/6L76P9L7dv/S+3b/0vt2/9L7dv/S+3b/x/FtP8JJSD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSUg/0vt2/9L7dv/S+3b/0vt2/9L7dv/S+3b/0vt2/8fxbT/CSUg/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAklIP8fxbT/S+3b/0vt2/9L7dv/S+3b/0vt2/8fxbT/H8W0/wklIP8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJJSD/Gqqn/x/FtP8fxbT/H8W0/x/FtP8fxbT/H8W0/xqqp/8JJSD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAklIP8aqqf/H8W0/x/FtP8fxbT/H8W0/xqqp/8JJSD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSUg/wklIP8JJSD/CSUg/wklIP8JJSD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="), c=>c.charCodeAt(0));
+  if (model === "netherrack") spriteBytes = Uint8Array.from(atob("Txoa/08aGv9XISH/UBUU/2MnJ/9WHyD/Txoa/2MoJf9wMDH/UBUU/1AVFP9vMTH/g0FB/3IvMf9WHyD/UBUU/08aGv9kKSb/cDAx/2MnJ/9NGxr/cDAx/2MnJ/9PGhr/Vh8g/2MnJ/9vMTH/hENC/3AwMf9hKCf/Yycn/1YfIP9jJyf/cDAx/2MnJ/9yLzH/UBwZ/2EoJ/9wMDH/Yycn/1AVFP9wMDH/Yycn/3ExM/9jJyf/cDAx/2MnJ/9QFRT/cDAz/3AwMf9wMDH/Yycn/3IvMf9wMDH/hUFB/3AwMf9AFRb/Txoa/1YfIP9kKSj/cDAx/2MnJ/9WHyD/Txoa/3AwMf+DQUH/cDAx/08aHP9jJyf/cDAx/3AwMf9hKCf/Txoa/0AVFv9QFRL/Txoa/2MnJ/9WHyD/Txoa/2MnJ/9PGhr/Yycn/4VBP/9wMDH/Txoa/2MnJ/9jJyf/Thwb/2UoKP9wMDH/cDAx/2MnJ/9PGhr/QBUW/z8WFP9PGhr/Yycn/08aGv9xMTP/ZCko/1AVFP9AFBj/QBcV/08aGv9wMDH/Yycn/4NBQf9wMDH/Vh8g/1AVFP9QHBv/cDAx/3AwMf9WHyD/UBUU/1AVFP9CFBT/Txoc/08aGv9QFRT/Yycn/3AwMf+DQUH/g0FB/3ExM/9QHBv/Yycn/3AwMf9WHyD/Txoa/08aGv9PGhr/Txoa/3ExM/9kJyf/Yycn/1AVFP9wMDH/cDAx/4RDQv9jJyf/Yycn/3AwMf9jJyf/QBUW/0AVFv9NGxr/TRsa/3IvMf+CQkH/cDAx/2MnJ/9QFRT/ZCko/3AwMf9jJyf/cDAx/1YfIP9PGhr/Yycn/08aGv9jJyf/Vh8g/1AVFP9jJyf/cDAx/2MnJ/9wMDH/cDAx/04cG/9kKSj/cDAx/3AwMf9PGhr/UBUU/z8VFv9jJyf/cDAx/2EmJv9wMDH/UBUU/3AwMf9wMDH/cDAx/2EoJ/9RFhX/Txoa/3AwMf9WHyD/UBUS/0AVFv9jJyf/cDAx/2MnJ/9wMDH/Yycn/0AVFv9PGhr/cDAz/2QpKP9QHBv/Yycn/2MnJ/9PGhr/ThYU/2MnJ/9jJyf/Yycn/3AwMf9wMDH/g0FB/3AwMf9PGxj/QBUW/1AVFP9QFRT/Yycn/3AwMf9kJyf/cDAx/2QpKP9OHBv/Yycn/3AwMf9jJyf/Yycn/28vMP9jJyf/Vh8g/0AVFv9QFRT/Yycn/4NCP/+DQUH/cTEz/2IqJv9PGhr/ZCko/08aGv9jJyf/Yiko/2MnJ/9RFhX/UBUU/1AcGf9PGhr/Txoa/3AwMf+CQkH/cTE1/2QpKP9WIh//ZCcn/3IvMf9QFRT/Vh8g/w=="), c=>c.charCodeAt(0));
   let faces = [];
-  let yaw = -0.33;
-  let pitch = -0.10;
+  let yaw = model === "netherrack" ? -.65 : -.33;
+  let pitch = model === "netherrack" ? .45 : -.10;
   let dragging = false;
   let lastX = 0;
   let lastY = 0;
@@ -29,6 +32,14 @@
   const quad = (coords, color, normal) => { faces.push({ coords, color, normal }); };
 
   function prepare() {
+    if (model === 'netherrack') {
+      const axes = [[[1,0,0],[0,1,0],[0,0,1]], [[-1,0,0],[0,1,0],[0,0,-1]], [[0,0,-1],[0,1,0],[1,0,0]], [[0,0,1],[0,1,0],[-1,0,0]], [[1,0,0],[0,0,-1],[0,1,0]], [[1,0,0],[0,0,1],[0,-1,0]]];
+      axes.forEach(([u,v,n],face)=>{for(let y=0;y<16;y++)for(let x=0;x<16;x++){
+        const pt=(a,b)=>n.map((q,i)=>q*6+u[i]*a*.75+v[i]*b*.75);
+        const i=(y*16+x)*4; const color=spriteBytes.slice(i,i+3);
+        quad([pt(x-8,7-y),pt(x-7,7-y),pt(x-7,8-y),pt(x-8,8-y)],shaded(color,[.85,.72,.7,.85,1,.55][face]),n);
+      }}); return true;
+    }
     const data = spriteBytes;
     const cols = 16, rows = 16;
     const pixelAt = (x, y) => {
@@ -115,7 +126,7 @@
   wrapper.addEventListener('keydown',event=>{
     if (!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Home'].includes(event.key)) return;
     event.preventDefault();
-    if (event.key==='Home') {yaw=-.33;pitch=-.1;}
+    if (event.key==='Home') {yaw=model==='netherrack'?-.65:-.33;pitch=model==='netherrack'?.45:-.1;}
     if (event.key==='ArrowLeft') yaw-=.18;
     if (event.key==='ArrowRight') yaw+=.18;
     if (event.key==='ArrowUp') pitch=Math.max(-1.2,pitch-.18);
@@ -124,4 +135,5 @@
   });
   if ('ResizeObserver' in window) new ResizeObserver(()=> {if (faces.length) render();}).observe(wrapper);
   else window.addEventListener('resize',()=>{if (faces.length) render();},{passive:true});
+  });
 })();

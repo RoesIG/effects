@@ -1,0 +1,363 @@
+/* La clasificación queda aislada de las reglas históricas compartidas. */
+@font-face {
+  font-family: Cuadros;
+  src: url(assets/cuadros.woff) format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+#crono {
+  width: min(100%, 1420px);
+  margin: 0 auto;
+  min-width: 0;
+  padding: clamp(24px, 4.2vh, 55px) clamp(24px, 4vw, 70px) 38px;
+  --line: #ffffff13;
+  --red: #ff777f;
+  --columns: 0.65fr 2fr 1.36fr 1.07fr 1.19fr;
+  --face: 72px;
+  --pad: 8px;
+  --size: 104px;
+}
+#crono h2 {
+  letter-spacing: -0.045em;
+  margin: 0 0 20px;
+  font-size: clamp(21px, 2.15vw, 30px);
+  color: #f9f5fa;
+}
+#crono .standings {
+  border: 1px solid #ffffff1a;
+  border-radius: 14px;
+  background: #121015;
+}
+#crono :is(.rank-row, .rank-columns) {
+  display: grid;
+  grid-template-columns: var(--columns);
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 0 2%;
+  justify-items: center;
+}
+#crono .rank-columns,
+.mobile-label {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #b3a8b9;
+}
+#crono .rank-columns {
+  min-height: 50px;
+  border-radius: 14px 14px 0 0;
+  background: #ffffff03;
+}
+#crono .rank-row {
+  position: relative;
+  min-height: clamp(158px, 18vh, 196px);
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding-block: 13px;
+}
+#crono .rank-row:hover {
+  background: #ffffff03;
+}
+#crono .rank-position {
+  font-size: clamp(26px, 2vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #e0c2a4;
+}
+#crono .rank-row:nth-child(2) .rank-position {
+  color: #f2cc72;
+}
+#crono .rank-row:nth-child(3) .rank-position {
+  color: #bbc9e0;
+}
+#crono .rank-participants {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: clamp(15px, 1.6vw, 29px);
+}
+#crono .standings .rank-participants .rank-member {
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  grid-template-rows: auto auto 14px;
+  min-width: 0;
+}
+#crono .portrait {
+  display: grid;
+  place-items: center;
+  padding: var(--pad);
+  border-radius: 12px;
+  background: linear-gradient(145deg, #4a4752, #32303c);
+  border: 1px solid #ffffff24;
+  box-shadow: inset 0 1px #ffffff0c;
+}
+#crono .portrait .rank-avatar {
+  display: block;
+  object-fit: contain;
+  width: var(--face);
+  height: var(--face);
+  image-rendering: pixelated;
+  filter: none;
+}
+#crono .rank-member[data-result="loss"] .portrait {
+  border-color: #eb535cbb;
+  background: linear-gradient(145deg, #642e37, #43242d);
+  box-shadow:
+    inset 0 0 12px #ff45585e,
+    0 0 11px 1px #ff344348;
+}
+#crono .rank-member-name {
+  margin: 8px 0 2px;
+  color: #ffe671;
+  font:
+    400 18px/21px Cuadros,
+    monospace;
+  white-space: nowrap;
+  text-shadow: 1.6px 1.6px #5c4524;
+  overflow-wrap: normal;
+}
+#crono .rank-defeat {
+  font: 700 9px/14px system-ui;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+#crono .rank-number {
+  font:
+    700 clamp(18px, 1.6vw, 24px)/1.3 ui-monospace,
+    Consolas,
+    monospace;
+  letter-spacing: -0.04em;
+  color: #f4f0f7;
+  font-variant-numeric: tabular-nums;
+}
+#crono .rank-row[data-result="loss"] .rank-number {
+  color: var(--red);
+}
+#crono .mobile-label {
+  display: none;
+}
+#crono .rank-row > .rank-challenge {
+  display: grid;
+  place-items: center;
+  grid-area: auto;
+}
+#crono .apple-control {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: var(--size);
+  height: var(--size);
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  outline-offset: 2px;
+  border-radius: 9px;
+}
+#crono .apple-control:focus-visible {
+  outline: 2px solid #e9b0cc;
+}
+#crono .apple-control.dragging {
+  cursor: grabbing;
+}
+#crono .apple-control canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#crono .apple-fallback {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+#crono [data-model="netherrack"] .apple-fallback {
+  transform: scale(1.35);
+}
+#crono [data-model="armor"] .apple-fallback {
+  transform: scale(1.45);
+}
+#crono .apple-tooltip {
+  z-index: 2;
+  position: absolute;
+  bottom: 98%;
+  background: #29252e;
+  border: 1px solid #45414e;
+  border-radius: 7px;
+  box-shadow: 0 6px 12px #0003;
+  white-space: nowrap;
+  color: #fff;
+  padding: 7px 10px;
+  font: 600 12px/1.3 system-ui;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.15s;
+}
+#crono .apple-control:is(:hover, :focus, .dragging) .apple-tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+@media (max-width: 1000px), (max-height: 800px) {
+  #crono {
+    --face: 68px;
+    --pad: 6px;
+    --size: 98px;
+    padding: 20px 3%;
+  }
+  #crono h2 {
+    margin-bottom: 14px;
+  }
+  #crono .rank-columns {
+    min-height: 42px;
+  }
+  #crono .rank-row {
+    min-height: 0;
+    padding-block: 10px;
+  }
+  #crono .rank-member-name {
+    margin-top: 6px;
+  }
+}
+@media (max-width: 890px) {
+  #crono {
+    --size: 86px;
+    --face: 59px;
+    --columns: 0.6fr 2.1fr 1.24fr 1fr 1fr;
+    padding-inline: 16px;
+  }
+  #crono .rank-columns {
+    font-size: 10px;
+  }
+  #crono .rank-participants {
+    gap: 12px;
+  }
+  #crono .rank-member-name {
+    font-size: 16px;
+  }
+  #crono .apple-tooltip {
+    right: 0;
+  }
+}
+@media (max-width: 685px) {
+  #crono {
+    padding: 20px 12px;
+    --size: 78px;
+    --face: clamp(46px, 10vw, 59px);
+    --pad: 5px;
+  }
+  #crono .rank-columns {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    min-height: 0;
+  }
+  #crono .standings .rank-row {
+    grid-template-columns: 10% minmax(126px, 1fr) minmax(80px, 22%) var(--size);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 5px;
+    padding: 16px 6px;
+  }
+  #crono .rank-row:nth-child(2) {
+    border: 0;
+  }
+  #crono .rank-row > .rank-position {
+    grid-area: 1/1/3/2;
+    font-size: 21px;
+  }
+  #crono .rank-row > .rank-participants {
+    grid-area: 1/2/3/3;
+    gap: 8px;
+  }
+  #crono .rank-row > .rank-number.rank-final-time {
+    grid-area: 1/3/2/4;
+    align-self: end;
+  }
+  #crono .rank-row > .rank-number.rank-final-attempts {
+    grid-area: 2/3/3/4;
+    align-self: start;
+  }
+  #crono .rank-row > .rank-number {
+    font-size: 16px;
+    margin: 0;
+    justify-self: center;
+  }
+  #crono .mobile-label {
+    display: block;
+    font: 600 9px/1.9 system-ui;
+  }
+  #crono .rank-row > .rank-challenge {
+    grid-area: 1/4/3/5;
+    justify-self: center;
+  }
+  #crono .rank-member-name {
+    font-size: 14px;
+    line-height: 18px;
+    margin: 6px 0 1px;
+  }
+  #crono .rank-defeat {
+    font-size: 8px;
+    letter-spacing: 0.015em;
+  }
+  #crono .portrait {
+    border-radius: 8px;
+  }
+}
+@media (max-width: 480px) {
+  #crono {
+    --size: clamp(56px, 17vw, 78px);
+    --face: clamp(41px, 12vw, 53px);
+    --pad: 4px;
+    padding-inline: 8px;
+  }
+  #crono h2 {
+    margin-left: 5px;
+  }
+  #crono .standings .rank-row {
+    grid-template-columns: 24px 1fr 74px var(--size);
+    gap: 4px;
+    padding: 15px 5px;
+  }
+  #crono .rank-member-name {
+    font-size: 13px;
+  }
+  #crono .rank-row > .rank-position {
+    font-size: 18px;
+  }
+  #crono .rank-row > .rank-participants {
+    gap: 6px;
+  }
+  #crono .rank-row > .rank-number {
+    font-size: 15px;
+  }
+}
+@media (max-width: 354px) {
+  #crono .standings .rank-row {
+    grid-template-columns: 19px 1fr 62px var(--size);
+    gap: 2px;
+    padding-inline: 3px;
+  }
+  #crono .rank-row > .rank-number {
+    font-size: 14px;
+  }
+  #crono .rank-row > .rank-participants {
+    gap: 3px;
+  }
+  #crono .rank-member-name {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #crono * {
+    transition: none !important;
+  }
+}
+#crono .apple-control.static {
+  cursor: default;
+}
